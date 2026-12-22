@@ -1,9 +1,27 @@
+<!-- readme:header-start -->
+# FaserF
+
+<!-- ha-marketplace:exclude-start -->
+[![CI](https://github.com/FaserF/FaserF/actions/workflows/ci.yml/badge.svg)](https://github.com/FaserF/FaserF/actions/workflows/ci.yml)
+[![GitHub Release](https://img.shields.io/github/v/release/FaserF/FaserF?style=flat-square)](https://github.com/FaserF/FaserF/releases)
+[![License](https://img.shields.io/github/license/FaserF/FaserF.svg?style=flat-square)](LICENSE)
+[![Hermes Agent](https://img.shields.io/badge/managed_by-Hermes_Fleet_AI-blue.svg)](https://github.com/apps/faserf-hermes-agent)
+<!-- ha-marketplace:exclude-end -->
+
+## 🧭 Quick Links
+
+| | | | |
+| :--- | :--- | :--- | :--- |
+| [📖 Repository](https://github.com/FaserF/FaserF) | [✨ Features](#-features) | [📦 Installation](#-installation) | [🐛 Issues](https://github.com/FaserF/FaserF/issues) |
+| [🛡️ Security](SECURITY.md) | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |
+<!-- readme:header-end -->
+
+<!-- readme:custom-start -->
 <h1 align="center">Hi there, I'm Fabian 👋</h1>
 <h3 align="center">A passionate scripter and home automatizer from Germany 🇩🇪</h3>
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=faserf" alt="faserf trophies" />
   </a>
 </p>
 
@@ -13,7 +31,7 @@
 - 🌱 I’m currently improving my skills in **Python** and **PowerShell**.
 - 👨‍💻 All of my projects are available at **[My Repositories](https://github.com/FaserF?tab=repositories)**.
 - 📄 Find me on the web: **[fabiseitz.de](https://fabiseitz.de/)**
-- 📫 Reach me at: **github@fabiseitz.de**
+- 📫 Reach me at: **<github@fabiseitz.de>**
 
 ## Tech Stack 🛠️
 
@@ -21,7 +39,7 @@
   <a href="https://azure.microsoft.com/" target="_blank">
     <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="azure" />
   </a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank">
+  <a href="https://en.wikipedia.org/wiki/Bash_(Unix_shell)" target="_blank">
     <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="bash" />
   </a>
   <a href="https://www.docker.com/" target="_blank">
@@ -59,3 +77,44 @@
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="youtube" />
   </a>
 </p>
+<!-- readme:custom-end -->
+
+<!-- readme:install-start -->
+## 📦 Installation
+
+```bash
+git clone https://github.com/FaserF/FaserF.git
+cd repo
+```
+<!-- readme:install-end -->
+
+<!-- readme:support-start -->
+## ❤️ Support This Project
+
+> I maintain this project in my **free time** — bug hunting, new features, and testing on real hardware. Every donation helps keep open-source projects independent and 100% free.
+
+<div align="center">
+
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor%20on-GitHub-%23EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/FaserF)&nbsp;&nbsp;
+[![PayPal](https://img.shields.io/badge/Donate%20via-PayPal-%2300457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/FaserF)
+
+</div>
+<!-- readme:support-end -->
+
+<!-- readme:footer-start -->
+## 🤖 Autonomous Agent Commands
+
+Interact with `faserf-hermes-agent[bot]` in issues and pull requests:
+
+- `@faserf-hermes-agent review` — Request an on-demand automated code review.
+- `@faserf-hermes-agent resolve` — Request autonomous investigation and bugfix PR generation.
+- `@faserf-hermes-agent help` — Display supported commands and capabilities.
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome via the [issues page](https://github.com/FaserF/FaserF/issues).
+
+## 📄 License
+
+Distributed under the [MIT License](LICENSE).
+<!-- readme:footer-end -->
