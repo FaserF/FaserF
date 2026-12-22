@@ -1,4 +1,10 @@
 <!-- readme:header-start -->
+<!-- ha-marketplace:exclude-start -->
+<p align="center">
+  <img src="https://opengraph.githubassets.com/1/FaserF/FaserF" alt="FaserF Banner" width="100%">
+</p>
+<!-- ha-marketplace:exclude-end -->
+
 # FaserF
 
 <!-- ha-marketplace:exclude-start -->
@@ -17,7 +23,6 @@
 <!-- readme:header-end -->
 
 <!-- readme:custom-start -->
-<h1 align="center">Hi there, I'm Fabian 👋</h1>
 <h3 align="center">A passionate scripter and home automatizer from Germany 🇩🇪</h3>
 
 <p align="center">
@@ -84,7 +89,7 @@
 
 ```bash
 git clone https://github.com/FaserF/FaserF.git
-cd repo
+cd FaserF
 ```
 <!-- readme:install-end -->
 
@@ -99,6 +104,8 @@ cd repo
 [![PayPal](https://img.shields.io/badge/Donate%20via-PayPal-%2300457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/FaserF)
 
 </div>
+
+More sponsorship options: [https://fabiseitz.de/sponsor.html](https://fabiseitz.de/sponsor.html)
 <!-- readme:support-end -->
 
 <!-- readme:footer-start -->
