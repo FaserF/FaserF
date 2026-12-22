@@ -39,7 +39,7 @@
   <a href="https://azure.microsoft.com/" target="_blank">
     <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="azure" />
   </a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank">
+  <a href="https://en.wikipedia.org/wiki/Bash_(Unix_shell)" target="_blank">
     <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="bash" />
   </a>
   <a href="https://www.docker.com/" target="_blank">
