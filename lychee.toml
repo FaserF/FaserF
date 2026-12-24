@@ -1,0 +1,5 @@
+accept = [200, 204, 206, 429, 999]
+exclude = [
+  "^https://www\\.gnu\\.org/software/bash/",
+  "^https://(www\\.)?linkedin\\.com/",
+]
