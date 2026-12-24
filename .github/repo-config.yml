@@ -1,6 +1,10 @@
 # Hermes Fleet Configuration
 type: generic
 profile: full
+readme:
+  managed: false
+keep_local_workflows:
+  - update-profile-stats.yml
 openhands:
   enabled: true
   auto_triage: true
