@@ -1,1 +1,4 @@
-exclude = ["^https://www\\.gnu\\.org/software/bash/"]
+exclude = [
+  "^https://www\\.gnu\\.org/software/bash/",
+  "^https://(www\\.)?linkedin\\.com/",
+]
