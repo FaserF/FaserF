@@ -1,10 +1,14 @@
-# Hermes Fleet Configuration
 type: generic
 profile: full
 readme:
   managed: false
+  owner: FaserF
+  repo_name: FaserF
+  has_releases: false
+  banner:
+    mode: github
 keep_local_workflows:
-  - update-profile-stats.yml
+- update-profile-stats.yml
 openhands:
   enabled: true
   auto_triage: true
@@ -14,15 +18,11 @@ code_review:
 releases:
   enabled: true
 permissions:
-  # admins: (optional — omit to auto-detect from repo owner + collaborator write/admin permissions)
-  # admins:
-  #   - FaserF
-  #   - Eidolf
   allow_collaborators: true
   public_actions:
-    - review
-    - help
+  - review
+  - help
   restricted_actions:
-    - resolve
-    - autofix
-    - pause
+  - resolve
+  - autofix
+  - pause
