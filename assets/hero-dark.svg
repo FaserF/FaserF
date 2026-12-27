@@ -49,7 +49,7 @@
     <rect x="32" y="156" width="262" height="36" rx="10" fill="#1C2330" stroke="#30363D" stroke-width="1"/>
     <circle cx="50" cy="174" r="4.5" fill="#38BDF8"/>
     <text x="64" y="179" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Smart Home</text>
-    <text x="150" y="179" fill="#9DA7B3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">· 67+ HA projects</text>
+    <text x="150" y="179" fill="#9DA7B3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">· 68+ HA projects</text>
   </g>
   <g>
     <rect x="308" y="156" width="264" height="36" rx="10" fill="#1C2330" stroke="#30363D" stroke-width="1"/>
