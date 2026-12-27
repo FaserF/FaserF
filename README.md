@@ -1,3 +1,5 @@
+# Fabian Seitz (@FaserF)
+
 <div align="center">
 
 <picture>
@@ -8,11 +10,11 @@
 
 <br>
 
-[![Website](https://img.shields.io/badge/fabiseitz.de-0F172A?style=for-the-badge&logo=safari&logoColor=38BDF8)](https://fabiseitz.de)
-[![HA Catalog](https://img.shields.io/badge/HA_Catalog_66%2B-03A9F4?style=for-the-badge&logo=homeassistant&logoColor=white)](https://fabiseitz.de/ha)
-[![HA Community](https://img.shields.io/badge/HA_Community-18BCF2?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white)](https://community.home-assistant.io/u/faserf/summary)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabiseitz/)
-[![Sponsor](https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/FaserF)
+[![Website](https://img.shields.io/badge/fabiseitz.de-0F172A?style=flat-square&logo=safari&logoColor=38BDF8)](https://fabiseitz.de)
+[![HA Catalog](https://img.shields.io/badge/HA_Catalog_66%2B-03A9F4?style=flat-square&logo=homeassistant&logoColor=white)](https://fabiseitz.de/ha)
+[![HA Community](https://img.shields.io/badge/HA_Community-18BCF2?style=flat-square&logo=homeassistantcommunitystore&logoColor=white)](https://community.home-assistant.io/u/faserf/summary)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabiseitz/)
+[![Sponsor](https://img.shields.io/badge/Sponsor-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/FaserF)
 
 </div>
 
@@ -21,7 +23,7 @@
 I am **Fabian Seitz**, an IT Systems Engineer, Automation Architect, and VHS IT Lecturer based in **Munich, Germany**.
 My work sits at the intersection of **local-first Smart Home engineering**, **Vibecoding & autonomous AI agent workflows**, and **end-to-end infrastructure automation** — turning complex, repetitive operations into resilient open-source systems.
 
-## Core Focus
+## 🎯 Core Focus
 
 <table>
   <tr>
@@ -46,7 +48,7 @@ My work sits at the intersection of **local-first Smart Home engineering**, **Vi
   </tr>
 </table>
 
-## Live Telemetry
+## 📊 Live Telemetry
 
 <div align="center">
 
@@ -60,7 +62,7 @@ My work sits at the intersection of **local-first Smart Home engineering**, **Vi
 
 </div>
 
-## Featured Projects
+## 🚀 Featured Projects
 
 ### Smart Home & Home Assistant
 
@@ -99,7 +101,7 @@ My work sits at the intersection of **local-first Smart Home engineering**, **Vi
 
 > Explore all 66+ Home Assistant integrations & add-ons with one-click install links and Starlight docs at **[fabiseitz.de/ha](https://fabiseitz.de/ha)**.
 
-## Core Stack
+## 🛠️ Core Stack
 
 **Languages & Frameworks**
 
@@ -125,7 +127,7 @@ My work sits at the intersection of **local-first Smart Home engineering**, **Vi
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Entra_%26_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 
-## Community & Support
+## ❤️ Community & Support
 
 - **Community Leadership:** Founder & administrator of the **TCL Android TV Updates** Telegram ecosystem (`17,000+` group members · `45,000+` channel subscribers) and active contributor across the Home Assistant ecosystem.
 - **Teaching:** Part-time **IT Lecturer at Volkshochschule (VHS)** sharing practical knowledge in systems administration, automation, and software development.
