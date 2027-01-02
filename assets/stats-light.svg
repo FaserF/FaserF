@@ -14,12 +14,12 @@
   <!-- 2x2 KPI Tiles -->
   <g>
     <rect x="24" y="54" width="184" height="68" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
-    <text x="40" y="88" fill="#0284C7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800">693</text>
+    <text x="40" y="88" fill="#0284C7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800">696</text>
     <text x="40" y="109" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Total GitHub Stars</text>
   </g>
   <g>
     <rect x="222" y="54" width="184" height="68" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
-    <text x="238" y="88" fill="#7C3AED" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800">15,262</text>
+    <text x="238" y="88" fill="#7C3AED" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800">15,272</text>
     <text x="238" y="109" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">12-Month Commits</text>
   </g>
   <g>
@@ -29,7 +29,7 @@
   </g>
   <g>
     <rect x="222" y="134" width="184" height="68" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
-    <text x="238" y="168" fill="#059669" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800">485</text>
+    <text x="238" y="168" fill="#059669" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800">489</text>
     <text x="238" y="189" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">12-Month Pull Requests</text>
   </g>
 
@@ -51,7 +51,7 @@
   </g>
   <g>
     <rect x="736" y="54" width="118" height="54" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
-    <text x="750" y="80" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800">143</text>
+    <text x="750" y="80" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800">144</text>
     <text x="750" y="98" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Total Forks</text>
   </g>
 
@@ -61,23 +61,23 @@
     <rect x="474" y="132" width="380" height="11" rx="5"/>
   </clipPath>
   <g clip-path="url(#lang-bar-clip-light)">
-    <rect x="474.00" y="132" width="161.12" height="11" fill="#3572A5"/>
-    <rect x="635.12" y="132" width="98.42" height="11" fill="#A97BFF"/>
-    <rect x="733.54" y="132" width="58.90" height="11" fill="#f1e05a"/>
-    <rect x="792.44" y="132" width="25.08" height="11" fill="#3178c6"/>
-    <rect x="817.52" y="132" width="24.32" height="11" fill="#7355dd"/>
+    <rect x="474.00" y="132" width="160.74" height="11" fill="#3572A5"/>
+    <rect x="634.74" y="132" width="98.04" height="11" fill="#A97BFF"/>
+    <rect x="732.78" y="132" width="58.52" height="11" fill="#f1e05a"/>
+    <rect x="791.30" y="132" width="25.46" height="11" fill="#7355dd"/>
+    <rect x="816.76" y="132" width="25.08" height="11" fill="#3178c6"/>
     <rect x="841.84" y="132" width="12.16" height="11" fill="#5686a5"/>
   </g>
   <circle cx="478" cy="160" r="3.8" fill="#3572A5"/>
-  <text x="487" y="164" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8">Python 42.4%</text>
+  <text x="487" y="164" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8">Python 42.3%</text>
   <circle cx="606" cy="160" r="3.8" fill="#A97BFF"/>
-  <text x="615" y="164" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8">Kotlin 25.9%</text>
+  <text x="615" y="164" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8">Kotlin 25.8%</text>
   <circle cx="728" cy="160" r="3.8" fill="#f1e05a"/>
-  <text x="737" y="164" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8">JavaScript 15.5%</text>
-  <circle cx="478" cy="184" r="3.8" fill="#3178c6"/>
-  <text x="487" y="188" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8">TypeScript 6.6%</text>
-  <circle cx="606" cy="184" r="3.8" fill="#7355dd"/>
-  <text x="615" y="188" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8">C# 6.4%</text>
+  <text x="737" y="164" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8">JavaScript 15.4%</text>
+  <circle cx="478" cy="184" r="3.8" fill="#7355dd"/>
+  <text x="487" y="188" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8">C# 6.7%</text>
+  <circle cx="606" cy="184" r="3.8" fill="#3178c6"/>
+  <text x="615" y="188" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8">TypeScript 6.6%</text>
   <circle cx="728" cy="184" r="3.8" fill="#5686a5"/>
   <text x="737" y="188" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8">GLSL 3.2%</text>
 </svg>
